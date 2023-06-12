@@ -10,4 +10,4 @@ Language: JavaScript
 * Progression
 
 ## Timeline
-* Sunday 11 June 2023: Complete Can aiming
+* Sunday 11 June 2023: Complete Can aiming, Work on sprites and designs.
