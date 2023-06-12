@@ -1,0 +1,13 @@
+# Project Outline
+
+Language: JavaScript
+
+## Parts
+* Background
+* Player Sprite
+* Enemies
+* Music
+* Progression
+
+## Timeline
+* Sunday 11 June 2023: Complete Can aiming
