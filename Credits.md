@@ -1,2 +1,2 @@
 ## SFX
-    * Can shake: https://www.zapsplat.com
+* Can shake: https://www.zapsplat.com
