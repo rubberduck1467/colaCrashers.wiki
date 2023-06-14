@@ -16,5 +16,6 @@ Language: JavaScript
     * Friday 16 June 2023: Complete launch w/o power. Done Thursday 13 June 2023
     * Friday 16 June 2023: Add falling when can reaches end of flight time.
     * Sunday 18 June 2023: incorporate power scaling into launch power and speed 
+    * Wednesday 14 June 2023: add power bar. DONE Wednesday 14 June 2023
 
 
